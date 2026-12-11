@@ -3,6 +3,7 @@
 
 Main Street AI Brief publishes once a week, on Friday. From Friday, December 4, 2026, new issues are miniature crash courses and copyable setup blueprints for AI and agentic workflows, such as setting up Grok Bot for one part of a small shop. Most issues cover blue-collar trades and small manufacturing. An occasional issue covers any small business. Issues and use cases published earlier stay as they are, including one-off prompts.
 
+- [Catch late supplier orders before they stall a job](https://mainstreetaibrief.com/issues/grokbot-supplier-po-chase.html)
 - [Turn quote emails into draft replies you approve](https://mainstreetaibrief.com/issues/grokbot-quote-email-intake.html)
 - [Write aftercare instructions clients actually follow](https://mainstreetaibrief.com/issues/aftercare-instructions.html)
 - [Write an engagement letter scope clients understand](https://mainstreetaibrief.com/issues/engagement-letter-scope.html)
@@ -42,6 +43,7 @@ Main Street AI Brief publishes once a week, on Friday. From Friday, December 4, 
 - [Local Services Ads to Google Ads: what to save first](https://mainstreetaibrief.com/use-cases/local-services-ads-move-checklist.html): Google is moving Local Services Ads into Google Ads, and old performance reports won't carry over. Save them, record your settings, and recheck after.
 - [How to write a lawn care or cleaning service agreement](https://mainstreetaibrief.com/use-cases/recurring-service-agreement.html): Turn the terms you explain at every first visit into a one-page agreement for recurring customers: what's included, price, rain days, cancellation and renewal.
 - [Set up Grok Bot to draft replies to quote emails](https://mainstreetaibrief.com/use-cases/grokbot-quote-email-intake.html): Set up Grok Bot to read quote-request emails, flag missing details and save draft replies you approve. 30-minute crash course, copyable blueprint, watch-outs.
+- [Set up a routine to chase late supplier POs](https://mainstreetaibrief.com/use-cases/grokbot-supplier-po-chase.html): Set up a weekday routine that checks open supplier POs, flags late or unconfirmed orders and drafts chase emails you approve. Crash course and setup blueprint.
 - [Write product descriptions for 50 items in an afternoon](https://mainstreetaibrief.com/use-cases/write-product-descriptions.html): A batch method for writing accurate, on-brand product descriptions with AI from your own spec notes, in batches of 10, without the generic filler.
 - [Answer the same customer questions once: hours, orders, allergens](https://mainstreetaibrief.com/use-cases/answer-repeat-customer-questions.html): Turn the 10 questions customers ask every day into one accurate FAQ and a set of saved replies, so you stop typing the same answers in DMs and on the phone.
 - [How to write restaurant menu descriptions](https://mainstreetaibrief.com/use-cases/menu-descriptions.html): Write appetizing menu descriptions from your own ingredients and allergen notes with AI, then check every claim before the menu goes out.
