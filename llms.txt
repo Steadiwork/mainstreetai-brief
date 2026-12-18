@@ -3,6 +3,7 @@
 
 Main Street AI Brief publishes once a week, on Friday. From Friday, December 4, 2026, new issues are miniature crash courses and copyable setup blueprints for AI and agentic workflows, such as setting up Grok Bot for one part of a small shop. Most issues cover blue-collar trades and small manufacturing. An occasional issue covers any small business. Issues and use cases published earlier stay as they are, including one-off prompts.
 
+- [Set up an AI front-office assistant for one daily job](https://mainstreetaibrief.com/issues/grokbot-front-office-assistant.html)
 - [Catch late supplier orders before they stall a job](https://mainstreetaibrief.com/issues/grokbot-supplier-po-chase.html)
 - [Turn quote emails into draft replies you approve](https://mainstreetaibrief.com/issues/grokbot-quote-email-intake.html)
 - [Write aftercare instructions clients actually follow](https://mainstreetaibrief.com/issues/aftercare-instructions.html)
@@ -36,6 +37,7 @@ Main Street AI Brief publishes once a week, on Friday. From Friday, December 4, 
 - [Ask customers for Google reviews: text and email scripts](https://mainstreetaibrief.com/use-cases/ask-for-google-reviews.html): A copy-paste prompt for a polite text and email asking customers for an honest Google review, plus where to get your review link and Google's rules.
 - [How to write a Google Business Profile description](https://mainstreetaibrief.com/use-cases/google-business-profile-description.html): A copy-paste prompt for a Google Business Profile description, Google's rules on what it can't include, and how to check Google's own AI suggestion.
 - [How to politely say no to a customer's discount request](https://mainstreetaibrief.com/use-cases/say-no-to-a-discount.html): How to turn down a discount request without losing the customer: offer less scope, not less price. Free AI prompt, example reply and watch-outs.
+- [Set up a Grok Bot front-office assistant for one job](https://mainstreetaibrief.com/use-cases/grokbot-front-office-assistant.html): Set up a Grok Bot front-office assistant for one daily job—morning inbox triage, follow-up drafts and calendar checks—with approval guardrails.
 - [Turn job-site notes into a clear estimate customers understand](https://mainstreetaibrief.com/use-cases/job-notes-to-estimate.html): Turn walkthrough notes into a clean, itemized estimate with plain-English scope and exclusions. You set the prices; AI writes it up for you to check.
 - [Follow up on quotes that went quiet](https://mainstreetaibrief.com/use-cases/follow-up-on-quotes.html): A three-message follow-up plan for quotes with no reply, written once with AI and reused, so fairly priced jobs don't go to whoever followed up first.
 - [Tell customers about a price increase without losing them](https://mainstreetaibrief.com/use-cases/announce-a-price-increase.html): Use AI to draft a short, honest price-change notice and a phone script for regulars, so customers hear it from you early, with reasons and a date.
